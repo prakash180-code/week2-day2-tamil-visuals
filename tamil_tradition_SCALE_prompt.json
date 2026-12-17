@@ -1,0 +1,71 @@
+{
+  "framework": "SCALE",
+  "subject": {
+    "description": "The two small girls shown in the supplied reference photo. Both girls are the central subjects throughout the video.",
+    "reference_image_instructions": "Use the supplied photo as the visual reference. Preserve each girl's recognizable facial features, age-appropriate appearance, hairstyle, clothing and proportions. Do not replace, merge, duplicate or alter their identities."
+  },
+  "composition": {
+    "shot": "Medium-wide full-body composition with both girls clearly visible together near the centre of the frame.",
+    "lens": "Natural perspective with a 35mm cinematic lens look.",
+    "angle": "Eye-level view.",
+    "framing": "Leave enough space around the girls for a gentle camera move. Keep both faces unobstructed."
+  },
+  "action": {
+    "subject_action": "The girls make small, natural movements: gently turning towards each other, smiling and briefly looking at the festive setting. Keep their movements calm and age-appropriate.",
+    "continuity": "Maintain consistent faces, clothing, body proportions and positions throughout the clip."
+  },
+  "location": {
+    "place": "A traditional Chettinad-style courtyard in Tamil Nadu, India.",
+    "region": "Chettinad, Tamil Nadu",
+    "era": "Present day",
+    "cultural_moment": "Thai Pongal harvest festival, with a neat kolam, a decorated traditional Pongal pot and sugarcane.",
+    "time_of_day": "Early morning"
+  },
+  "esthetic": {
+    "lighting": "Soft natural morning light, warm highlights and realistic shadows.",
+    "palette": [
+      "warm terracotta",
+      "earthy brown",
+      "turmeric yellow",
+      "leaf green",
+      "soft cream"
+    ],
+    "style": "Photorealistic, warm and culturally respectful portrayal of Tamil Nadu culture, with natural expressions and realistic textures. Avoid exaggerated or postcard-like styling.",
+    "aspect_ratio": "16:9"
+  },
+  "setting": {
+    "place": "Chettinad-style courtyard, Tamil Nadu, India",
+    "era": "Present day",
+    "time_of_day": "Early morning"
+  },
+  "lighting": "Soft natural early-morning light with gentle warm highlights and realistic shadows.",
+  "camera": {
+    "shot": "Medium-wide full-body shot showing both girls together",
+    "lens": "35mm natural cinematic perspective",
+    "angle": "Eye-level"
+  },
+  "palette": [
+    "warm terracotta",
+    "earthy brown",
+    "turmeric yellow",
+    "leaf green",
+    "soft cream"
+  ],
+  "style": "Photorealistic and culturally respectful Tamil Nadu festival scene, with natural expressions and realistic textures.",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "Changing the girls' identities, facial features, hairstyles, clothing or ages",
+    "Duplicating either girl or adding extra children",
+    "Distorted faces, hands, fingers or body proportions",
+    "Unnatural, exaggerated or unsafe movements",
+    "Overcrowded decorations or stereotypical cultural clichés",
+    "Unrelated festival elements",
+    "Text, captions, logos or watermarks",
+    "Cartoon or illustration style"
+  ],
+  "motion": {
+    "subject_motion": "Both girls make subtle, natural movements together in the courtyard: a gentle turn towards one another, a small smile and a brief look towards the Pongal decorations. Keep movements calm and age-appropriate.",
+    "camera_move": "A slow, smooth 120-degree orbit around the two girls at a consistent eye-level distance. Keep both girls in view and in focus throughout; no fast movement, sudden zooms or cuts.",
+    "duration_seconds": 5
+  }
+}

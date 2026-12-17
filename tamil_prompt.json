@@ -1,0 +1,59 @@
+{
+  "framework": "SCALE",
+
+  "subject": {
+    "description": "Two adorable little Tamil girls, approximately 5-7 years old, wearing colourful traditional Pavadai Sattai outfits. Both are original fictional characters.",
+    "appearance": "Natural childlike facial features, traditional hairstyles decorated with jasmine flowers, authentic Tamil festive attire."
+  },
+
+  "composition": {
+    "framing": "Both girls clearly visible together near the centre."
+  },
+
+  "action": {
+    "subject_action": "The girls gently turn towards each other, smile and admire the Pongal decorations.",
+    "continuity": "Maintain consistent faces, clothing and proportions."
+  },
+
+  "location": {
+    "place": "Traditional Chettinad courtyard",
+    "region": "Chettinad, Tamil Nadu, India",
+    "era": "Present day",
+    "cultural_moment": "Thai Pongal harvest festival with traditional Pongal pot, sugarcane and beautiful kolam.",
+    "time_of_day": "golden hour"
+  },
+
+  "camera": {
+    "shot": "Close-up",
+    "lens": "35mm cinematic lens",
+    "angle": "Eye-level"
+  },
+
+  "esthetic": {
+    "lighting": "Soft natural morning light with warm highlights.",
+    "palette": [
+      "Warm terracotta",
+      "Earthy brown",
+      "Turmeric yellow",
+      "Leaf green",
+      "Soft cream"
+    ],
+    "style": "Photorealistic cinematic video portraying authentic Tamil culture.",
+    "aspect_ratio": "16:9"
+  },
+
+  "avoid": [
+    "Distorted faces or hands",
+    "Extra children",
+    "Unnatural movements",
+    "Cartoon appearance",
+    "Unrelated festival decorations",
+    "Text, captions or watermarks"
+  ],
+
+  "motion": {
+    "subject_motion": "Both girls gently turn towards each other, smile and briefly look at the Pongal decorations.",
+    "camera_move": "Slow, smooth 120-degree cinematic orbit while keeping both girls in focus.",
+    "duration_seconds": 5
+  }
+}
